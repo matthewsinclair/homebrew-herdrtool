@@ -1,7 +1,7 @@
-# homebrew-hrdrcfg
+# homebrew-herdrtool
 
-Homebrew tap for [hrdrcfg](https://github.com/matthewsinclair/hrdrcfg): open a project's Herdr space from the project's own config.
+Homebrew tap for [herdrtool](https://github.com/matthewsinclair/herdrtool): tools for Herdr. herdrtool replaces hrdrcfg.
 
 ```
-brew install matthewsinclair/hrdrcfg/hrdrcfg
+brew install matthewsinclair/herdrtool/herdrtool
 ```
