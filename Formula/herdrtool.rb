@@ -1,9 +1,9 @@
 class Herdrtool < Formula
-  desc "Tools for Herdr: open a project's Herdr space from its own config"
+  desc "Tools for Herdr: open spaces from their config, and act on many terminals"
   homepage "https://github.com/matthewsinclair/herdrtool"
   url "https://github.com/matthewsinclair/herdrtool.git",
-      tag:      "v0.4.0",
-      revision: "270c2960a919b70ce6a333004fba5477eeb06f7a"
+      tag:      "v0.5.0",
+      revision: "0dea52406063ccb395107d02935a365916325591"
   license "MIT"
 
   depends_on "jq"
@@ -13,7 +13,7 @@ class Herdrtool < Formula
   end
 
   def install
-    libexec.install "bin", "VERSION"
+    libexec.install "bin", "lib", "VERSION"
     bin.install_symlink libexec/"bin/herdrtool"
   end
 
